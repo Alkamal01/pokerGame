@@ -1,0 +1,9 @@
+[package]
+
+name = "pokers"
+version = "0.1.0"
+edition = "2021"
+authors = ["Jelte Fennema <github-tech@jeltef.nl>"]
+
+[dependencies]
+rand = "0.8"
